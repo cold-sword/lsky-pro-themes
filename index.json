@@ -6,5 +6,13 @@
     "author": "Spark Studio",
     "tags": ["简洁", "模块化布局", "卡片风格"],
     "repo": "https://github.com/xxx/demo"
+  },
+  {
+    "id": "leaf",
+    "name": "绿叶 Leaf",
+    "description": "清新绿叶风格主题：基于官方默认主题重新设计，首页含上传面板、数据统计、核心能力、应用场景、FAQ、友链与广告位，支持暗色模式，可直接安装，也可前后端分离部署到 Cloudflare Pages / Vercel",
+    "author": "cold-sword",
+    "tags": ["绿色", "清新", "暗色模式", "前后端分离", "Vue3", "NaiveUI"],
+    "repo": "https://github.com/cold-sword/lsky-leaf"
   }
 ]
